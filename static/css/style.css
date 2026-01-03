@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    background: #9ebb62;
+    text-align: center;
+}
+
+form {
+    background: rgb(20, 209, 226);
+    width: 300px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+input, button {
+    margin: 10px;
+    padding: 8px;
+}
+
+a {
+    display: block;
+    margin: 10px;
+}
